@@ -1,0 +1,6 @@
+{
+  "name": "The Agent Trio — AI Event Planner",
+  "description": "Three collaborative AI agents plan, budget in INR, and stress-test your event schedule and checklist.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
