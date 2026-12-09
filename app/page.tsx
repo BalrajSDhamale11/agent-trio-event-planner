@@ -178,8 +178,11 @@ export default function HomePage() {
         >
           <button
             type="button"
-            onClick={() => setActiveTab("schedule")}
-            className={`flex flex-col items-center gap-1 py-1 px-3 rounded-xl min-h-[44px] min-w-[44px] justify-center transition-colors ${
+            onClick={() => {
+              setActiveTab("schedule");
+              window.scrollTo({ top: 350, behavior: "smooth" });
+            }}
+            className={`flex flex-col items-center gap-1 py-1 px-3 rounded-xl min-h-[44px] min-w-[44px] justify-center transition-colors focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#8B7CFF] ${
               activeTab === "schedule" ? "text-[#8B7CFF]" : "text-[#8A94B2]"
             }`}
           >
@@ -189,8 +192,11 @@ export default function HomePage() {
 
           <button
             type="button"
-            onClick={() => setActiveTab("budget")}
-            className={`flex flex-col items-center gap-1 py-1 px-3 rounded-xl min-h-[44px] min-w-[44px] justify-center transition-colors ${
+            onClick={() => {
+              setActiveTab("budget");
+              window.scrollTo({ top: 350, behavior: "smooth" });
+            }}
+            className={`flex flex-col items-center gap-1 py-1 px-3 rounded-xl min-h-[44px] min-w-[44px] justify-center transition-colors focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#8B7CFF] ${
               activeTab === "budget" ? "text-[#8B7CFF]" : "text-[#8A94B2]"
             }`}
           >
@@ -200,8 +206,11 @@ export default function HomePage() {
 
           <button
             type="button"
-            onClick={() => setActiveTab("checklist")}
-            className={`flex flex-col items-center gap-1 py-1 px-3 rounded-xl min-h-[44px] min-w-[44px] justify-center transition-colors ${
+            onClick={() => {
+              setActiveTab("checklist");
+              window.scrollTo({ top: 350, behavior: "smooth" });
+            }}
+            className={`flex flex-col items-center gap-1 py-1 px-3 rounded-xl min-h-[44px] min-w-[44px] justify-center transition-colors focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#8B7CFF] ${
               activeTab === "checklist" ? "text-[#8B7CFF]" : "text-[#8A94B2]"
             }`}
           >
